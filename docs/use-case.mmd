@@ -1,0 +1,30 @@
+flowchart LR
+  learner([學習者])
+  admin([教材管理員])
+  speech([客語語音服務])
+  subgraph HakkaGo["講客啦 HakkaGo"]
+    login([註冊、登入、登出])
+    accent([切換客語腔調])
+    material([觀看或聆聽情境教材])
+    vocab([搜尋與收藏詞彙])
+    record([錄音跟讀與重聽])
+    asr([辨識客語語音])
+    feedback([查看學習回饋])
+    challenge([完成每日闖關])
+    progress([查看進度與練習歷史])
+    manage([維護課程、詞彙及發音])
+  end
+  learner --- login
+  learner --- accent
+  learner --- material
+  learner --- vocab
+  learner --- record
+  learner --- feedback
+  learner --- challenge
+  learner --- progress
+  admin --- login
+  admin --- manage
+  record -. 經同意且服務可用 .-> asr
+  speech --- asr
+  asr --> feedback
+  challenge --> feedback

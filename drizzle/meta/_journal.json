@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796610159662,
+      "tag": "0000_robust_jackal",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796611391825,
+      "tag": "0001_daily_lesson_activity",
+      "breakpoints": true
+    }
+  ]
+}

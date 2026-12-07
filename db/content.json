@@ -1,0 +1,497 @@
+[
+  {
+    "id": "eat",
+    "scenarioId": "life",
+    "meaning": "吃飯",
+    "forms": [
+      {
+        "dialectId": "sixian",
+        "term": "食飯",
+        "pinyin": "siid fan",
+        "sourceUrl": "https://elearning.hakka.gov.tw/hakka/dictionary?keyword=%E9%A3%9F%E9%A3%AF&main_word=%E9%A3%9F%E9%A3%AF",
+        "originalAudio": "https://elearning.hakka.gov.tw/hakka/files/dictionaries/8/5/si/si-07-038.mp3",
+        "audioUrl": "/media/eat-sixian.mp3",
+        "exampleHakka": "做事喊毋行，食飯走第一！",
+        "exampleMandarin": "做事喊不動，吃飯跑第一！",
+        "exampleAudioUrl": "/media/eat-sixian-example.mp3",
+        "originalExampleAudio": "https://elearning.hakka.gov.tw/hakka/files/dictionaries/8/5/si/si-07-038s.mp3",
+        "duration": 5.0155
+      },
+      {
+        "dialectId": "hailu",
+        "term": "食飯",
+        "pinyin": "shidˋ pon+",
+        "sourceUrl": "https://elearning.hakka.gov.tw/hakka/dictionary?keyword=%E9%A3%9F%E9%A3%AF&main_word=%E9%A3%9F%E9%A3%AF",
+        "originalAudio": "https://elearning.hakka.gov.tw/hakka/files/dictionaries/8/5/ha/ha-07-038.mp3",
+        "audioUrl": "/media/eat-hailu.mp3",
+        "exampleHakka": "做事喊毋停動，食飯走第一！",
+        "exampleMandarin": "做事喊不動，吃飯跑第一！",
+        "exampleAudioUrl": "/media/eat-hailu-example.mp3",
+        "originalExampleAudio": "https://elearning.hakka.gov.tw/hakka/files/dictionaries/8/5/ha/ha-07-038s.mp3",
+        "duration": 3.63102
+      }
+    ]
+  },
+  {
+    "id": "tea",
+    "scenarioId": "life",
+    "meaning": "喝茶",
+    "forms": [
+      {
+        "dialectId": "sixian",
+        "term": "食茶",
+        "pinyin": "siid caˇ",
+        "sourceUrl": "https://elearning.hakka.gov.tw/hakka/dictionary?keyword=%E9%A3%9F%E8%8C%B6&main_word=%E9%A3%9F%E8%8C%B6",
+        "originalAudio": "https://elearning.hakka.gov.tw/hakka/files/dictionaries/8/1/si/si-07-051.mp3",
+        "audioUrl": "/media/tea-sixian.mp3",
+        "exampleHakka": "阿賢哥，入來食茶啊！",
+        "exampleMandarin": "阿賢哥，進來喝茶啊！",
+        "exampleAudioUrl": "/media/tea-sixian-example.mp3",
+        "originalExampleAudio": "https://elearning.hakka.gov.tw/hakka/files/dictionaries/8/1/si/si-07-051s.mp3",
+        "duration": 3.604875
+      },
+      {
+        "dialectId": "hailu",
+        "term": "食茶",
+        "pinyin": "shidˋ ca",
+        "sourceUrl": "https://elearning.hakka.gov.tw/hakka/dictionary?keyword=%E9%A3%9F%E8%8C%B6&main_word=%E9%A3%9F%E8%8C%B6",
+        "originalAudio": "https://elearning.hakka.gov.tw/hakka/files/dictionaries/8/1/ha/ha-07-051.mp3",
+        "audioUrl": "/media/tea-hailu.mp3",
+        "exampleHakka": "阿賢哥，落來食茶啊！",
+        "exampleMandarin": "阿賢哥，進來喝茶啊！",
+        "exampleAudioUrl": "/media/tea-hailu-example.mp3",
+        "originalExampleAudio": "https://elearning.hakka.gov.tw/hakka/files/dictionaries/8/1/ha/ha-07-051s.mp3",
+        "duration": 2.690612
+      }
+    ]
+  },
+  {
+    "id": "thanks",
+    "scenarioId": "life",
+    "meaning": "謝謝",
+    "forms": [
+      {
+        "dialectId": "sixian",
+        "term": "恁仔細",
+        "pinyin": "an31 zii31 se55",
+        "sourceUrl": "https://elearning.hakka.gov.tw/hakka/dictionary?keyword=%E6%81%81%E4%BB%94%E7%B4%B0&main_word=%E6%81%81%E4%BB%94%E7%B4%B0",
+        "originalAudio": "https://elearning.hakka.gov.tw/hakka/files/dictionaries/5/si/hk0000000120-1-1.mp3",
+        "audioUrl": "/media/thanks-sixian.mp3",
+        "exampleHakka": "好得大家摎𠊎𢯭手伐草，恁仔細",
+        "exampleMandarin": "幸虧大家幫我除草，非常感謝。",
+        "exampleAudioUrl": null,
+        "originalExampleAudio": null,
+        "duration": null
+      },
+      {
+        "dialectId": "hailu",
+        "term": "承蒙你",
+        "pinyin": "shin55 mung55 ngi55",
+        "sourceUrl": "https://elearning.hakka.gov.tw/hakka/dictionary?keyword=%E6%89%BF%E8%92%99%E4%BD%A0&main_word=%E6%89%BF%E8%92%99%E4%BD%A0",
+        "originalAudio": "https://elearning.hakka.gov.tw/hakka/files/dictionaries/5/ha/hk0000011822-1-2.mp3",
+        "audioUrl": "/media/thanks-hailu.mp3",
+        "exampleHakka": "承蒙你摎𠊎𢯭手搬桌仔",
+        "exampleMandarin": "謝謝你幫我搬桌子",
+        "exampleAudioUrl": null,
+        "originalExampleAudio": null,
+        "duration": null
+      }
+    ]
+  },
+  {
+    "id": "train",
+    "scenarioId": "commute",
+    "meaning": "火車",
+    "forms": [
+      {
+        "dialectId": "sixian",
+        "term": "火車",
+        "pinyin": "foˋ caˊ",
+        "sourceUrl": "https://elearning.hakka.gov.tw/hakka/dictionary?keyword=%E7%81%AB%E8%BB%8A&main_word=%E7%81%AB%E8%BB%8A",
+        "originalAudio": "https://elearning.hakka.gov.tw/hakka/files/dictionaries/8/1/si/si-11-007.mp3",
+        "audioUrl": "/media/train-sixian.mp3",
+        "exampleHakka": "坐火車去花蓮。",
+        "exampleMandarin": "坐火車去花蓮。",
+        "exampleAudioUrl": "/media/train-sixian-example.mp3",
+        "originalExampleAudio": "https://elearning.hakka.gov.tw/hakka/files/dictionaries/8/1/si/si-11-007s.mp3",
+        "duration": 2.612219
+      },
+      {
+        "dialectId": "hailu",
+        "term": "火車",
+        "pinyin": "foˊ chaˋ",
+        "sourceUrl": "https://elearning.hakka.gov.tw/hakka/dictionary?keyword=%E7%81%AB%E8%BB%8A&main_word=%E7%81%AB%E8%BB%8A",
+        "originalAudio": "https://elearning.hakka.gov.tw/hakka/files/dictionaries/8/1/ha/ha-11-007.mp3",
+        "audioUrl": "/media/train-hailu.mp3",
+        "exampleHakka": "坐火車去花蓮。",
+        "exampleMandarin": "坐火車去花蓮。",
+        "exampleAudioUrl": "/media/train-hailu-example.mp3",
+        "originalExampleAudio": "https://elearning.hakka.gov.tw/hakka/files/dictionaries/8/1/ha/ha-11-007s.mp3",
+        "duration": 1.906939
+      }
+    ]
+  },
+  {
+    "id": "high-speed-rail",
+    "scenarioId": "commute",
+    "meaning": "高速鐵路",
+    "forms": [
+      {
+        "dialectId": "sixian",
+        "term": "高鐵",
+        "pinyin": "goˊ tiedˋ",
+        "sourceUrl": "https://elearning.hakka.gov.tw/hakka/dictionary?keyword=%E9%AB%98%E9%90%B5&main_word=%E9%AB%98%E9%90%B5",
+        "originalAudio": "https://elearning.hakka.gov.tw/hakka/files/dictionaries/8/1/si/si-11-011.mp3",
+        "audioUrl": "/media/high-speed-rail-sixian.mp3",
+        "exampleHakka": "坐高鐵出差當（蓋）利便。",
+        "exampleMandarin": "坐高鐵出差很方便。",
+        "exampleAudioUrl": "/media/high-speed-rail-sixian-example.mp3",
+        "originalExampleAudio": "https://elearning.hakka.gov.tw/hakka/files/dictionaries/8/1/si/si-11-011s.mp3",
+        "duration": 7.549375
+      },
+      {
+        "dialectId": "hailu",
+        "term": "高鐵",
+        "pinyin": "goˋ tied",
+        "sourceUrl": "https://elearning.hakka.gov.tw/hakka/dictionary?keyword=%E9%AB%98%E9%90%B5&main_word=%E9%AB%98%E9%90%B5",
+        "originalAudio": "https://elearning.hakka.gov.tw/hakka/files/dictionaries/8/1/ha/ha-11-011.mp3",
+        "audioUrl": "/media/high-speed-rail-hailu.mp3",
+        "exampleHakka": "坐高鐵出差當利便。",
+        "exampleMandarin": "坐高鐵出差很方便。",
+        "exampleAudioUrl": "/media/high-speed-rail-hailu-example.mp3",
+        "originalExampleAudio": "https://elearning.hakka.gov.tw/hakka/files/dictionaries/8/1/ha/ha-11-011s.mp3",
+        "duration": 2.716735
+      }
+    ]
+  },
+  {
+    "id": "meeting",
+    "scenarioId": "work",
+    "meaning": "開會",
+    "forms": [
+      {
+        "dialectId": "sixian",
+        "term": "開會",
+        "pinyin": "koiˊ fi",
+        "sourceUrl": "https://elearning.hakka.gov.tw/hakka/dictionary?keyword=%E9%96%8B%E6%9C%83&main_word=%E9%96%8B%E6%9C%83",
+        "originalAudio": "https://elearning.hakka.gov.tw/hakka/files/dictionaries/8/1/si/si-06-045.mp3",
+        "audioUrl": "/media/meeting-sixian.mp3",
+        "exampleHakka": "下禮拜愛開會。",
+        "exampleMandarin": "下禮拜要開會。",
+        "exampleAudioUrl": "/media/meeting-sixian-example.mp3",
+        "originalExampleAudio": "https://elearning.hakka.gov.tw/hakka/files/dictionaries/8/1/si/si-06-045s.mp3",
+        "duration": 3.004063
+      },
+      {
+        "dialectId": "hailu",
+        "term": "開會",
+        "pinyin": "koiˋ fui+",
+        "sourceUrl": "https://elearning.hakka.gov.tw/hakka/dictionary?keyword=%E9%96%8B%E6%9C%83&main_word=%E9%96%8B%E6%9C%83",
+        "originalAudio": "https://elearning.hakka.gov.tw/hakka/files/dictionaries/8/1/ha/ha-06-045.mp3",
+        "audioUrl": "/media/meeting-hailu.mp3",
+        "exampleHakka": "下禮拜愛開會。",
+        "exampleMandarin": "下禮拜要開會。",
+        "exampleAudioUrl": "/media/meeting-hailu-example.mp3",
+        "originalExampleAudio": "https://elearning.hakka.gov.tw/hakka/files/dictionaries/8/1/ha/ha-06-045s.mp3",
+        "duration": 2.089796
+      }
+    ]
+  },
+  {
+    "id": "computer",
+    "scenarioId": "work",
+    "meaning": "電腦",
+    "forms": [
+      {
+        "dialectId": "sixian",
+        "term": "電腦",
+        "pinyin": "tien noˋ",
+        "sourceUrl": "https://elearning.hakka.gov.tw/hakka/dictionary?keyword=%E9%9B%BB%E8%85%A6&main_word=%E9%9B%BB%E8%85%A6",
+        "originalAudio": "https://elearning.hakka.gov.tw/hakka/files/dictionaries/8/1/si/si-11-026.mp3",
+        "audioUrl": "/media/computer-sixian.mp3",
+        "exampleHakka": "搞電腦。",
+        "exampleMandarin": "玩電腦。",
+        "exampleAudioUrl": "/media/computer-sixian-example.mp3",
+        "originalExampleAudio": "https://elearning.hakka.gov.tw/hakka/files/dictionaries/8/1/si/si-11-026s.mp3",
+        "duration": 2.481625
+      },
+      {
+        "dialectId": "hailu",
+        "term": "電腦",
+        "pinyin": "tien+ noˊ",
+        "sourceUrl": "https://elearning.hakka.gov.tw/hakka/dictionary?keyword=%E9%9B%BB%E8%85%A6&main_word=%E9%9B%BB%E8%85%A6",
+        "originalAudio": "https://elearning.hakka.gov.tw/hakka/files/dictionaries/8/1/ha/ha-11-026.mp3",
+        "audioUrl": "/media/computer-hailu.mp3",
+        "exampleHakka": "搞電腦。",
+        "exampleMandarin": "玩電腦。",
+        "exampleAudioUrl": "/media/computer-hailu-example.mp3",
+        "originalExampleAudio": "https://elearning.hakka.gov.tw/hakka/files/dictionaries/8/1/ha/ha-11-026s.mp3",
+        "duration": 1.38449
+      }
+    ]
+  },
+  {
+    "id": "internet",
+    "scenarioId": "work",
+    "meaning": "上網",
+    "forms": [
+      {
+        "dialectId": "sixian",
+        "term": "上網",
+        "pinyin": "songˊ miongˋ",
+        "sourceUrl": "https://elearning.hakka.gov.tw/hakka/dictionary?keyword=%E4%B8%8A%E7%B6%B2&main_word=%E4%B8%8A%E7%B6%B2",
+        "originalAudio": "https://elearning.hakka.gov.tw/hakka/files/dictionaries/8/2/si/1si-14-039.mp3",
+        "audioUrl": "/media/internet-sixian.mp3",
+        "exampleHakka": "用手機仔上網盡利便。",
+        "exampleMandarin": "用手機上網很方便。",
+        "exampleAudioUrl": "/media/internet-sixian-example.mp3",
+        "originalExampleAudio": "https://elearning.hakka.gov.tw/hakka/files/dictionaries/8/2/si/1si-14-039s.mp3",
+        "duration": 3.552653
+      },
+      {
+        "dialectId": "hailu",
+        "term": "上網",
+        "pinyin": "shongˋ miongˊ",
+        "sourceUrl": "https://elearning.hakka.gov.tw/hakka/dictionary?keyword=%E4%B8%8A%E7%B6%B2&main_word=%E4%B8%8A%E7%B6%B2",
+        "originalAudio": "https://elearning.hakka.gov.tw/hakka/files/dictionaries/8/2/ha/1ha-14-039.mp3",
+        "audioUrl": "/media/internet-hailu.mp3",
+        "exampleHakka": "用手機上網盡利便。",
+        "exampleMandarin": "用手機上網很方便。",
+        "exampleAudioUrl": "/media/internet-hailu-example.mp3",
+        "originalExampleAudio": "https://elearning.hakka.gov.tw/hakka/files/dictionaries/8/2/ha/1ha-14-039s.mp3",
+        "duration": 4.135375
+      }
+    ]
+  },
+  {
+    "id": "phone",
+    "scenarioId": "work",
+    "meaning": "手機",
+    "forms": [
+      {
+        "dialectId": "sixian",
+        "term": "手機仔",
+        "pinyin": "suˋ giˊ eˋ",
+        "sourceUrl": "https://elearning.hakka.gov.tw/hakka/dictionary?keyword=%E6%89%8B%E6%A9%9F%E4%BB%94&main_word=%E6%89%8B%E6%A9%9F%E4%BB%94",
+        "originalAudio": "https://elearning.hakka.gov.tw/hakka/files/dictionaries/8/5/si/si-11-011.mp3",
+        "audioUrl": "/media/phone-sixian.mp3",
+        "exampleHakka": "緊搞手機仔，目珠會壞忒（壞核）！",
+        "exampleMandarin": "一直玩手機，眼睛會壞掉！",
+        "exampleAudioUrl": "/media/phone-sixian-example.mp3",
+        "originalExampleAudio": "https://elearning.hakka.gov.tw/hakka/files/dictionaries/8/5/si/si-11-011s.mp3",
+        "duration": 8.097938
+      },
+      {
+        "dialectId": "hailu",
+        "term": "手機",
+        "pinyin": "shiuˊ giˋ",
+        "sourceUrl": "https://elearning.hakka.gov.tw/hakka/dictionary?keyword=%E6%89%8B%E6%A9%9F&main_word=%E6%89%8B%E6%A9%9F",
+        "originalAudio": "https://elearning.hakka.gov.tw/hakka/files/dictionaries/8/5/ha/ha-11-011.mp3",
+        "audioUrl": "/media/phone-hailu.mp3",
+        "exampleHakka": "緊搞手機，目珠會壞忒！",
+        "exampleMandarin": "一直玩手機，眼睛會壞掉！",
+        "exampleAudioUrl": "/media/phone-hailu-example.mp3",
+        "originalExampleAudio": "https://elearning.hakka.gov.tw/hakka/files/dictionaries/8/5/ha/ha-11-011s.mp3",
+        "duration": 2.612245
+      }
+    ]
+  },
+  {
+    "id": "work",
+    "scenarioId": "work",
+    "meaning": "上班",
+    "forms": [
+      {
+        "dialectId": "sixian",
+        "term": "上班",
+        "pinyin": "songˊ banˊ",
+        "sourceUrl": "https://elearning.hakka.gov.tw/hakka/dictionary?keyword=%E4%B8%8A%E7%8F%AD&main_word=%E4%B8%8A%E7%8F%AD",
+        "originalAudio": "https://elearning.hakka.gov.tw/hakka/files/dictionaries/8/1/si/si-12-029.mp3",
+        "audioUrl": "/media/work-sixian.mp3",
+        "exampleHakka": "打早就愛上班，還悿（𤸁）！",
+        "exampleMandarin": "一大早就要上班，很累！",
+        "exampleAudioUrl": "/media/work-sixian-example.mp3",
+        "originalExampleAudio": "https://elearning.hakka.gov.tw/hakka/files/dictionaries/8/1/si/si-12-029s.mp3",
+        "duration": 8.150188
+      },
+      {
+        "dialectId": "hailu",
+        "term": "上班",
+        "pinyin": "shongˋ banˋ",
+        "sourceUrl": "https://elearning.hakka.gov.tw/hakka/dictionary?keyword=%E4%B8%8A%E7%8F%AD&main_word=%E4%B8%8A%E7%8F%AD",
+        "originalAudio": "https://elearning.hakka.gov.tw/hakka/files/dictionaries/8/1/ha/ha-12-029.mp3",
+        "audioUrl": "/media/work-hailu.mp3",
+        "exampleHakka": "打早就愛上班，還悿！",
+        "exampleMandarin": "一大早就要上班，很累！",
+        "exampleAudioUrl": "/media/work-hailu-example.mp3",
+        "originalExampleAudio": "https://elearning.hakka.gov.tw/hakka/files/dictionaries/8/1/ha/ha-12-029s.mp3",
+        "duration": 3.343673
+      }
+    ]
+  },
+  {
+    "id": "after-work",
+    "scenarioId": "work",
+    "meaning": "下班",
+    "forms": [
+      {
+        "dialectId": "sixian",
+        "term": "下班",
+        "pinyin": "haˊ banˊ",
+        "sourceUrl": "https://elearning.hakka.gov.tw/hakka/dictionary?keyword=%E4%B8%8B%E7%8F%AD&main_word=%E4%B8%8B%E7%8F%AD",
+        "originalAudio": "https://elearning.hakka.gov.tw/hakka/files/dictionaries/8/1/si/si-12-016.mp3",
+        "audioUrl": "/media/after-work-sixian.mp3",
+        "exampleHakka": "六點正下班。",
+        "exampleMandarin": "六點才下班。",
+        "exampleAudioUrl": "/media/after-work-sixian-example.mp3",
+        "originalExampleAudio": "https://elearning.hakka.gov.tw/hakka/files/dictionaries/8/1/si/si-12-016s.mp3",
+        "duration": 3.134688
+      },
+      {
+        "dialectId": "hailu",
+        "term": "下班",
+        "pinyin": "haˋ banˋ",
+        "sourceUrl": "https://elearning.hakka.gov.tw/hakka/dictionary?keyword=%E4%B8%8B%E7%8F%AD&main_word=%E4%B8%8B%E7%8F%AD",
+        "originalAudio": "https://elearning.hakka.gov.tw/hakka/files/dictionaries/8/1/ha/ha-12-016.mp3",
+        "audioUrl": "/media/after-work-hailu.mp3",
+        "exampleHakka": "六點正下班。",
+        "exampleMandarin": "六點才下班。",
+        "exampleAudioUrl": "/media/after-work-hailu-example.mp3",
+        "originalExampleAudio": "https://elearning.hakka.gov.tw/hakka/files/dictionaries/8/1/ha/ha-12-016s.mp3",
+        "duration": 2.35102
+      }
+    ]
+  },
+  {
+    "id": "grandpa",
+    "scenarioId": "family",
+    "meaning": "祖父",
+    "forms": [
+      {
+        "dialectId": "sixian",
+        "term": "阿公",
+        "pinyin": "aˊ gungˊ",
+        "sourceUrl": "https://elearning.hakka.gov.tw/hakka/dictionary?keyword=%E9%98%BF%E5%85%AC&main_word=%E9%98%BF%E5%85%AC",
+        "originalAudio": "https://elearning.hakka.gov.tw/hakka/files/dictionaries/8/5/si/si-06-009.mp3",
+        "audioUrl": "/media/grandpa-sixian.mp3",
+        "exampleHakka": null,
+        "exampleMandarin": null,
+        "exampleAudioUrl": null,
+        "originalExampleAudio": null,
+        "duration": null
+      },
+      {
+        "dialectId": "hailu",
+        "term": "阿公",
+        "pinyin": "a+ gungˋ",
+        "sourceUrl": "https://elearning.hakka.gov.tw/hakka/dictionary?keyword=%E9%98%BF%E5%85%AC&main_word=%E9%98%BF%E5%85%AC",
+        "originalAudio": "https://elearning.hakka.gov.tw/hakka/files/dictionaries/8/5/ha/ha-06-009.mp3",
+        "audioUrl": "/media/grandpa-hailu.mp3",
+        "exampleHakka": null,
+        "exampleMandarin": null,
+        "exampleAudioUrl": null,
+        "originalExampleAudio": null,
+        "duration": null
+      }
+    ]
+  },
+  {
+    "id": "effort",
+    "scenarioId": "family",
+    "meaning": "辛苦",
+    "forms": [
+      {
+        "dialectId": "sixian",
+        "term": "辛苦",
+        "pinyin": "xinˊ kuˋ",
+        "sourceUrl": "https://elearning.hakka.gov.tw/hakka/dictionary?keyword=%E8%BE%9B%E8%8B%A6&main_word=%E8%BE%9B%E8%8B%A6",
+        "originalAudio": "https://elearning.hakka.gov.tw/hakka/files/dictionaries/8/1/si/si-05-084.mp3",
+        "audioUrl": "/media/effort-sixian.mp3",
+        "exampleHakka": "理家當（蓋）辛苦。",
+        "exampleMandarin": "持家很辛苦。",
+        "exampleAudioUrl": "/media/effort-sixian-example.mp3",
+        "originalExampleAudio": "https://elearning.hakka.gov.tw/hakka/files/dictionaries/8/1/si/si-05-084s.mp3",
+        "duration": 5.877551
+      },
+      {
+        "dialectId": "hailu",
+        "term": "辛苦",
+        "pinyin": "sinˋ kuˊ",
+        "sourceUrl": "https://elearning.hakka.gov.tw/hakka/dictionary?keyword=%E8%BE%9B%E8%8B%A6&main_word=%E8%BE%9B%E8%8B%A6",
+        "originalAudio": "https://elearning.hakka.gov.tw/hakka/files/dictionaries/8/1/ha/ha-05-084.mp3",
+        "audioUrl": "/media/effort-hailu.mp3",
+        "exampleHakka": "理家當辛苦。",
+        "exampleMandarin": "持家很辛苦。",
+        "exampleAudioUrl": "/media/effort-hailu-example.mp3",
+        "originalExampleAudio": "https://elearning.hakka.gov.tw/hakka/files/dictionaries/8/1/ha/ha-05-084s.mp3",
+        "duration": 4.075102
+      }
+    ]
+  },
+  {
+    "id": "market",
+    "scenarioId": "shopping",
+    "meaning": "市場",
+    "forms": [
+      {
+        "dialectId": "sixian",
+        "term": "市場",
+        "pinyin": "sii congˇ",
+        "sourceUrl": "https://elearning.hakka.gov.tw/hakka/dictionary?keyword=%E5%B8%82%E5%A0%B4&main_word=%E5%B8%82%E5%A0%B4",
+        "originalAudio": "https://elearning.hakka.gov.tw/hakka/files/dictionaries/8/1/si/si-12-026.mp3",
+        "audioUrl": "/media/market-sixian.mp3",
+        "exampleHakka": "市場肚，麼个都賣。",
+        "exampleMandarin": "市場裡，什麼都賣。",
+        "exampleAudioUrl": "/media/market-sixian-example.mp3",
+        "originalExampleAudio": "https://elearning.hakka.gov.tw/hakka/files/dictionaries/8/1/si/si-12-026s.mp3",
+        "duration": 3.448156
+      },
+      {
+        "dialectId": "hailu",
+        "term": "市場",
+        "pinyin": "shi+ chong",
+        "sourceUrl": "https://elearning.hakka.gov.tw/hakka/dictionary?keyword=%E5%B8%82%E5%A0%B4&main_word=%E5%B8%82%E5%A0%B4",
+        "originalAudio": "https://elearning.hakka.gov.tw/hakka/files/dictionaries/8/1/ha/ha-12-026.mp3",
+        "audioUrl": "/media/market-hailu.mp3",
+        "exampleHakka": "市場肚，麼个都賣。",
+        "exampleMandarin": "市場裡，什麼都賣。",
+        "exampleAudioUrl": "/media/market-hailu-example.mp3",
+        "originalExampleAudio": "https://elearning.hakka.gov.tw/hakka/files/dictionaries/8/1/ha/ha-12-026s.mp3",
+        "duration": 3.030204
+      }
+    ]
+  },
+  {
+    "id": "cheap",
+    "scenarioId": "shopping",
+    "meaning": "便宜",
+    "forms": [
+      {
+        "dialectId": "sixian",
+        "term": "便宜",
+        "pinyin": "pienˇ ngiˇ",
+        "sourceUrl": "https://elearning.hakka.gov.tw/hakka/dictionary?keyword=%E4%BE%BF%E5%AE%9C&main_word=%E4%BE%BF%E5%AE%9C",
+        "originalAudio": "https://elearning.hakka.gov.tw/hakka/files/dictionaries/8/1/si/si-12-022.mp3",
+        "audioUrl": "/media/cheap-sixian.mp3",
+        "exampleHakka": "菠麗菜（高麗菜）大出，十分便宜。",
+        "exampleMandarin": "高麗菜正盛產，非常便宜。",
+        "exampleAudioUrl": "/media/cheap-sixian-example.mp3",
+        "originalExampleAudio": "https://elearning.hakka.gov.tw/hakka/files/dictionaries/8/1/si/si-12-022s.mp3",
+        "duration": 12.355906
+      },
+      {
+        "dialectId": "hailu",
+        "term": "便宜",
+        "pinyin": "pien ngi",
+        "sourceUrl": "https://elearning.hakka.gov.tw/hakka/dictionary?keyword=%E4%BE%BF%E5%AE%9C&main_word=%E4%BE%BF%E5%AE%9C",
+        "originalAudio": "https://elearning.hakka.gov.tw/hakka/files/dictionaries/8/1/ha/ha-12-022.mp3",
+        "audioUrl": "/media/cheap-hailu.mp3",
+        "exampleHakka": "高麗菜大出，當便宜。",
+        "exampleMandarin": "高麗菜正盛產，非常便宜。",
+        "exampleAudioUrl": "/media/cheap-hailu-example.mp3",
+        "originalExampleAudio": "https://elearning.hakka.gov.tw/hakka/files/dictionaries/8/1/ha/ha-12-022s1.mp3",
+        "duration": 4.099813
+      }
+    ]
+  }
+]

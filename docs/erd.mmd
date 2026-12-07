@@ -1,0 +1,142 @@
+erDiagram
+  DIALECT ||--o{ USERS : preferred_by
+  USERS ||--o{ SESSION : authenticates
+  SCENARIO ||--o{ LESSON : classifies
+  SCENARIO ||--o{ VOCAB : classifies
+  VOCAB ||--o{ VOCAB_DIALECT : has_forms
+  DIALECT ||--o{ VOCAB_DIALECT : pronounces
+  LESSON ||--o{ LESSON_VOCAB : includes
+  VOCAB ||--o{ LESSON_VOCAB : appears_in
+  LESSON ||--o{ PRACTICE_ITEM : contains
+  VOCAB ||--o{ PRACTICE_ITEM : teaches
+  PRACTICE_ITEM ||--o{ PRACTICE_REFERENCE : uses
+  VOCAB_DIALECT ||--o{ PRACTICE_REFERENCE : supplies
+  USERS ||--o{ SPEECH_ATTEMPT : records
+  PRACTICE_ITEM ||--o{ SPEECH_ATTEMPT : prompts
+  DIALECT ||--o{ SPEECH_ATTEMPT : selected_for
+  USERS ||--o{ QUIZ_ATTEMPT : answers
+  PRACTICE_ITEM ||--o{ QUIZ_ATTEMPT : tests
+  DIALECT ||--o{ QUIZ_ATTEMPT : selected_for
+  USERS ||--o{ LESSON_PROGRESS : tracks
+  LESSON ||--o{ LESSON_PROGRESS : completed_as
+  LESSON_PROGRESS ||--o{ LESSON_ACTIVITY : reviewed_on
+  USERS ||--o{ VOCAB_PROGRESS : tracks
+  VOCAB_DIALECT ||--o{ VOCAB_PROGRESS : saved_as
+
+  DIALECT {
+    text id PK
+    text name
+  }
+  USERS {
+    uuid id PK
+    text email UK
+    text name
+    text password_hash
+    text role
+    text dialect_id FK
+    timestamptz created_at
+  }
+  SESSION {
+    text token_hash PK
+    uuid user_id FK
+    timestamptz expires_at
+  }
+  SCENARIO {
+    text id PK
+    text name
+    integer position
+  }
+  LESSON {
+    text id PK
+    text scenario_id FK
+    text title
+    text description
+    integer minutes
+    integer position
+    jsonb media
+    text source_url
+    text review_status
+    boolean published
+  }
+  VOCAB {
+    text id PK
+    text scenario_id FK
+    text meaning
+    text source_url
+    text review_status
+    integer position
+  }
+  VOCAB_DIALECT {
+    uuid id PK
+    text vocab_id FK "與 dialect_id 為複合唯一鍵"
+    text dialect_id FK
+    text term
+    text pinyin
+    text example_hakka "可為 NULL"
+    text example_mandarin "可為 NULL"
+    text example_audio_url "可為 NULL"
+    text audio_url "可為 NULL"
+    text source_url
+    text license
+    text review_status
+  }
+  LESSON_VOCAB {
+    text lesson_id PK, FK
+    text vocab_id PK, FK
+    integer position
+  }
+  PRACTICE_ITEM {
+    text id PK
+    text lesson_id FK
+    text vocab_id FK
+    text kind
+    text prompt
+    jsonb options
+    text answer "口說題可為 NULL"
+    text explanation
+    integer position
+  }
+  PRACTICE_REFERENCE {
+    text practice_item_id PK, FK
+    uuid vocab_dialect_id PK, FK
+  }
+  SPEECH_ATTEMPT {
+    uuid id PK
+    uuid user_id FK
+    text practice_item_id FK
+    text dialect_id FK
+    integer duration_ms
+    text status
+    text transcript "可為 NULL"
+    text model "可為 NULL"
+    real confidence "可為 NULL"
+    real score "只有已評估時才有分數"
+    text feedback "可為 NULL"
+    timestamptz created_at
+  }
+  QUIZ_ATTEMPT {
+    uuid id PK
+    uuid user_id FK
+    text practice_item_id FK
+    text dialect_id FK
+    text answer
+    boolean correct
+    timestamptz created_at
+  }
+  LESSON_PROGRESS {
+    uuid user_id PK, FK
+    text lesson_id PK, FK
+    timestamptz completed_at
+  }
+  LESSON_ACTIVITY {
+    uuid user_id PK, FK "與 lesson_id 合成外鍵"
+    text lesson_id PK, FK
+    date day PK
+  }
+  VOCAB_PROGRESS {
+    uuid user_id PK, FK
+    text vocab_id PK, FK "與 dialect_id 合成外鍵"
+    text dialect_id PK, FK
+    boolean favorite
+    timestamptz updated_at
+  }
